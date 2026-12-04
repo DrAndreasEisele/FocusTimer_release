@@ -52,6 +52,8 @@
 
 > [!TIP]
 > **Seamless In-App Updates:** Once installed, FocusTimer checks for new versions once a day, at 10 am, and installs them in seconds with a single click. You can turn the check off under **Settings › System & Updates**.
+>
+> **Beta Versions (Opt-in):** Under **Settings › System & Updates** you can choose to receive beta versions — new features sooner, less tested. Off by default; switching it off takes effect with the next regular version.
 
 ### Can't See the Icon? A Full Menu Bar Hides It
 
