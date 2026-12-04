@@ -84,6 +84,7 @@ permanent way in that no longer depends on the menu bar at all.
 * **No Telemetry, No Tracking:** No analytics, no keylogging, no advertising identifiers, no behavioural data of any kind.
 * **Presence, Not Activity:** The reminder to start a focus block asks macOS one question — *how many seconds since the last input* — and compares the answer on the spot. No key, click or window title is read, no permission is required, nothing is stored and nothing is sent. It can be switched off under **Settings › Focus**.
 * **One Outbound Connection — the Update Check:** Once a day, at 10 am, the app asks GitHub whether a newer version exists. Like any web request this transmits your IP address to GitHub, and nothing else. It can be switched off under **Settings › System & Updates**, at the cost of no longer being offered updates. The app states this itself in a notice on first launch.
+* **Claude Code Coupling (Beta Versions Only, Off by Default):** When switched on, a local Claude Code hook writes, per session, when a prompt was sent, whether Claude is still working and the tier announced in the answer's first line into a FocusTimer folder on your Mac. Prompt and answer text are never stored. The app keeps a local log of which break suggestions you took, to compare variants. Nothing is sent.
 * **Complete Data Ownership:** Instant local CSV export and a full reset are always available.
 
 ---
