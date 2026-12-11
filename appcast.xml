@@ -6,6 +6,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FocusTimer</title>
         <item>
+            <title>0.24.1</title>
+            <pubDate>Fri, 11 Dec 2026 17:09:27 +0100</pubDate>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>0.24.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Update check fixed</em></p>
+<h3>Fixed</h3>
+<ul><li>“Check for updates” no longer gets stuck</li></ul>
+]]></description>
+            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.24.1/FocusTimer-v0.24.1.zip" length="8574403" type="application/octet-stream" sparkle:edSignature="gIkBiYWI2eHHMEzdh88RzMT3Z5fnYn+w2n8xug22WczUSkybSD5d77ObUjVthOntUBNwTGjKLlVO92pybnkyBQ=="/>
+        </item>
+        <item>
             <title>0.25.0-beta.1</title>
             <pubDate>Fri, 11 Dec 2026 16:15:56 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -35,19 +47,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.24.0/FocusTimer-v0.24.0.zip" length="8569280" type="application/octet-stream" sparkle:edSignature="DW6Ic0ef086jJ23c/b6lNjV+M9IYeKcQwjVxWEH+dhysWuJZQ+JQ5t1yU4BGEVhoQxo1RYXh8CrQoRZC5j1JBA=="/>
         </item>
         <item>
-            <title>0.24.0-beta.2</title>
-            <pubDate>Fri, 11 Dec 2026 11:00:49 +0100</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>0.24.0-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><em>Safer app signature</em></p>
-<h3>Improved</h3>
-<ul><li>No unneeded special permissions</li><li>Update helpers signed correctly</li></ul>
-]]></description>
-            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.24.0-beta.2/FocusTimer-v0.24.0-beta.2.zip" length="8496185" type="application/octet-stream" sparkle:edSignature="FQqGIt9pwzvTTuFxp3LqqKmtFy3TDUfx7bOa9sPHPV++rWLWO4m2B3OTi0mgXMpFb7x+6D77WGmcLDJPvwVoAw=="/>
-        </item>
-        <item>
             <title>0.23.0</title>
             <pubDate>Fri, 04 Dec 2026 21:45:46 +0100</pubDate>
             <sparkle:version>27</sparkle:version>
@@ -63,25 +62,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 ]]></description>
             <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.23.0/FocusTimer-v0.23.0.zip" length="8495487" type="application/octet-stream" sparkle:edSignature="2wgY855T2zEeYP2g2XKpF9/SmHvavoJgsnXRv8h/S0x1sR2NAskry7Ad7a7BKNG4UHvh+oHwMwCvo1T1pGlKAA=="/>
         </item>
-        <item>
-            <title>0.22.0</title>
-            <pubDate>Tue, 10 Nov 2026 16:24:16 +0100</pubDate>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.22.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><em>Gentler lead-in to breaks, reliable session time</em></p>
-<h3>New</h3>
-<ul><li>Soft tone shortly before the break — can be switched off</li><li>Countdown two minutes before the 5-minute break, with notice</li></ul>
-<h3>Improved</h3>
-<ul><li>5-minute break: screen-free first, stretch only on request</li><li>Bilateral tapping off by default</li></ul>
-<h3>Fixed</h3>
-<ul><li>Session time recognises a lunch break with the lid closed</li><li>“Cancel” no longer resets the session time</li><li>Display sleeps and locks after an unanswered break</li></ul>
-]]></description>
-            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.22.0/FocusTimer-v0.22.0.zip" length="8336861" type="application/octet-stream" sparkle:edSignature="C/46ZkFtyhArtf4EbIbNtaggHleqHh6469CEWDXZNj2DCaDwpHXi8DuNZIER7vYQ98XrcWVo8dPmByZSfovUBQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: YLsjxGhDbbw3ZCiN4Octo5juVEpKhexoo3N2f/JLVhwFPhoRpzuzkOceL/eGlHplQBzSPFIaQDZd/caQvr7HCQ==
-length: 5555
+edSignature: 6i+SfmJDhONAuH2rvJe28yvaxChmuW/+zqM50V3FQHDkmMlTAg63zyG1sqnjcB6PhBDyt5PtC21EFz9ZH07KDA==
+length: 4201
 -->
