@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FocusTimer</title>
         <item>
+            <title>0.25.0-beta.1</title>
+            <pubDate>Fri, 11 Dec 2026 16:15:56 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.25.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Beta on par with 0.24.0</em></p>
+<h3>New</h3>
+<ul><li>Prompt after absence: continue or restart the block</li></ul>
+<h3>Improved</h3>
+<ul><li>Switch exercise: only enabled exercises</li><li>Claude coupling stays available in the beta</li></ul>
+]]></description>
+            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.25.0-beta.1/FocusTimer-v0.25.0-beta.1.zip" length="8570322" type="application/octet-stream" sparkle:edSignature="XxYALYvtb0GiF17Qmvxeb6/n/F7kC29WCrzxYii7XbPNl86sD/opD5neWwP2wVG8IPUFkMm0Uqk8rdMfkgslDQ=="/>
+        </item>
+        <item>
             <title>0.24.0</title>
             <pubDate>Fri, 11 Dec 2026 13:51:30 +0100</pubDate>
             <sparkle:version>30</sparkle:version>
@@ -67,6 +82,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 1E/2qfU2xZFnVBBuemfOo8nS4rVsKwxFDELscLHjBs3b/E0J7EKQxFNkPK934cMWUu2F3OElp/ElIHlmlROUBg==
-length: 4546
+edSignature: YLsjxGhDbbw3ZCiN4Octo5juVEpKhexoo3N2f/JLVhwFPhoRpzuzkOceL/eGlHplQBzSPFIaQDZd/caQvr7HCQ==
+length: 5555
 -->
