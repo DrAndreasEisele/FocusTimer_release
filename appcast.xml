@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FocusTimer</title>
         <item>
+            <title>0.26.0-beta.2</title>
+            <pubDate>Mon, 14 Dec 2026 12:57:24 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>36</sparkle:version>
+            <sparkle:shortVersionString>0.26.0-beta.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Claude break: second chance</em></p>
+<h3>Improved</h3>
+<ul><li>After “Later”, a new prompt asks once more</li></ul>
+]]></description>
+            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.26.0-beta.2/FocusTimer-v0.26.0-beta.2.zip" length="8603485" type="application/octet-stream" sparkle:edSignature="wHgq2KqSAn7KKhjGDRNhnIz2JuvFpEC+PYYG+Tu6IwbcW5jnFnS3h8SROaDI/BFkvicTTbhbmalZT4u3FlLQDA=="/>
+        </item>
+        <item>
             <title>0.26.0-beta.1</title>
             <pubDate>Mon, 14 Dec 2026 12:39:56 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -76,6 +89,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: Q8z03BIqBFYiVfP84LFdExwyEX0BV60I9k7H1qaZUSge4jndjvscSvE7J1CeY1yYhr6/jAB8/2rvyDjBHSlGDw==
-length: 5349
+edSignature: g3fclCtDxg2vxrzVHc42/DMUjwZcS0AFmFs7Z1auvb0tdcGQFvBF8JKlBVIm/KxSuRuzTsjZq+feyC+myaqfDg==
+length: 6234
 -->
