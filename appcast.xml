@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FocusTimer</title>
         <item>
+            <title>0.26.0-beta.1</title>
+            <pubDate>Mon, 14 Dec 2026 12:39:56 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>0.26.0-beta.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Tidier settings</em></p>
+<h3>Improved</h3>
+<ul><li>Settings reordered: essentials first, the rest under “Advanced”</li><li>Breathing visualiser with preview image</li><li>Reset keeps your statistics</li><li>Sound settings unified to Deep Resonance</li></ul>
+<h3>Fixed</h3>
+<ul><li>Countdown runs evenly, no skipped seconds</li><li>Return prompt stays top right, even after display changes</li><li>Cut-off texts</li></ul>
+]]></description>
+            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.26.0-beta.1/FocusTimer-v0.26.0-beta.1.zip" length="8600392" type="application/octet-stream" sparkle:edSignature="eRQ7Dz9tZiTQh4SkzuFaH/daPBlS6Uk859YBX/LD1H//pANk7JqtQnivFTDAmvhEH8bZ4TfzBk0y1ta1KXoAAA=="/>
+        </item>
+        <item>
             <title>0.25.0</title>
             <pubDate>Mon, 14 Dec 2026 12:38:59 +0100</pubDate>
             <sparkle:version>34</sparkle:version>
@@ -61,6 +76,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: GJ0OFz7GuHxwP6Vq+BubjteMAnB/Bx9kDjxT1NV8dSy9HZp8u5lggOnx63vF0ibonx4A6wYkAwjM+0fRQlK4AQ==
-length: 4159
+edSignature: Q8z03BIqBFYiVfP84LFdExwyEX0BV60I9k7H1qaZUSge4jndjvscSvE7J1CeY1yYhr6/jAB8/2rvyDjBHSlGDw==
+length: 5349
 -->
