@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FocusTimer</title>
         <item>
+            <title>0.26.0-beta.3</title>
+            <pubDate>Wed, 23 Dec 2026 12:30:31 +0100</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>0.26.0-beta.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
+            <description><![CDATA[<p><em>Claude break: less often, less intrusive</em></p>
+<h3>Improved</h3>
+<ul><li>Break suggestion only right after sending a prompt</li><li>Hidden automatically after 15 s without an answer</li></ul>
+]]></description>
+            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.26.0-beta.3/FocusTimer-v0.26.0-beta.3.zip" length="8605865" type="application/octet-stream" sparkle:edSignature="K6YdMh3a3uOQq3CACQ9SjEn0pQOoxuS7NMxH/ficZeWpj735kNPDPt0oc410G1OhcZMBC7skkKAkZk4pZRJoCg=="/>
+        </item>
+        <item>
             <title>0.26.0-beta.2</title>
             <pubDate>Mon, 14 Dec 2026 12:57:24 +0100</pubDate>
             <sparkle:channel>beta</sparkle:channel>
@@ -48,19 +61,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.25.0/FocusTimer-v0.25.0.zip" length="8600400" type="application/octet-stream" sparkle:edSignature="B1wa6DLTUyAHGqcdM/qxiKweFIjw6fqTwx7Uhj+7OlqrlU2SWR6LUoQbgDlcVceWLE2X2NUkjk75B3UoLqijDA=="/>
         </item>
         <item>
-            <title>0.25.0-beta.2</title>
-            <pubDate>Fri, 11 Dec 2026 17:10:38 +0100</pubDate>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>33</sparkle:version>
-            <sparkle:shortVersionString>0.25.0-beta.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
-            <description><![CDATA[<p><em>Update check fixed</em></p>
-<h3>Fixed</h3>
-<ul><li>“Check for updates” no longer gets stuck</li></ul>
-]]></description>
-            <enclosure url="https://github.com/DrAndreasEisele/FocusTimer_release/releases/download/v0.25.0-beta.2/FocusTimer-v0.25.0-beta.2.zip" length="8574395" type="application/octet-stream" sparkle:edSignature="qfl3wzjzaLzOOKUgmvle6uvLG8V5nE9WXm7wFqDBwLW1YUONjAWIidpuhPn3HKjPTQ7VseXbWl1+cy5u0DkSAA=="/>
-        </item>
-        <item>
             <title>0.24.1</title>
             <pubDate>Fri, 11 Dec 2026 17:09:27 +0100</pubDate>
             <sparkle:version>32</sparkle:version>
@@ -89,6 +89,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: g3fclCtDxg2vxrzVHc42/DMUjwZcS0AFmFs7Z1auvb0tdcGQFvBF8JKlBVIm/KxSuRuzTsjZq+feyC+myaqfDg==
-length: 6234
+edSignature: YL2ZmFG8tSIlxSNE7HVmri57z9VGsmzRPjAt3Zj862ht9owD8Ur52neQ4b41Yb56qcKyBU15WBpCea3u+qy1AA==
+length: 6323
 -->
